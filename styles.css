@@ -1,0 +1,111 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background-color: #1C1C1C;
+}
+
+.container{
+  background-color: #ECFDF5;
+  padding: 110px 50px 50px 50px;
+  margin: 0 auto;
+  width: 550px;
+}
+
+#input-1, #input-2, #input-3, #input-4{
+  background-image: url(images/icon-dots.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+input{
+  background-color: #273549;
+  color: #5DEF92;
+  text-align: center;
+  width: 211px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;;
+  line-height: 32px;
+  font-weight: 500;
+
+  padding: 5px 40px;
+}
+
+input::placeholder{
+  color: white;
+}
+
+.first-row{
+  display: flex;
+  justify-content: space-between;
+}
+
+.second-row{
+  display: flex;
+  margin-bottom: 20px;
+  justify-content: space-between;
+}
+
+.third-row{
+  display: flex;
+  justify-content: space-between;
+}
+
+p{
+  color: #6B7280;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  margin-bottom: 50px;
+}
+
+h1{
+  font-family: "Karla", sans-serif;
+  font-weight: 800;
+  font-size: 40px;
+  letter-spacing: -5%;
+  margin-bottom: 10px;
+  line-height: 40px;
+  color: #111827;
+}
+
+button, #passw-length{
+  background-color: #10B981;
+  color: white;
+  background-image: url(images/icon-lightning.png);
+  background-repeat: no-repeat;
+  background-position: 9px center;
+  padding: 9px 17px 9px 15px;
+  border: none;
+  border-radius: 6px;
+  width: 223px;
+  height: 42px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+#passw-length{
+  background-image: none;
+  margin-left: 20px;
+}
+
+hr{
+  background-color: #D5D4D8;
+  height: 2px;
+  border: none;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.green{
+  color: #10B981;
+}
